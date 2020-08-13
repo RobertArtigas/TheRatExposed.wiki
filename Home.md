@@ -6,21 +6,27 @@ Welcome to the TheRatExposed wiki!
   * System
     * Architecture
     * Environment
+    * I/O Delivery
     * System (...)
 
 * System
-    * Project
+    * Projects
     * Project class [???]
     * Embed Class [???]
     * Template Class [???]
+    * Dictionaries
     * Language (...)
 
 * Language
+  * Libraries
   * Application
     * Embeds [???]
     * Templates [???]
     * Dictionary
-      * Procedures
-      * ...
+    * Application Components (...)
+
+* Application Components
+  * Procedures
+  * ...
       
       
