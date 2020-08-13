@@ -2,30 +2,50 @@
 
 This is the theory. Theory does not always match reality.
 
-* RAT
-  * System
+* RAT (1)
+  * System (2)
     * Architecture
     * Environment
     * I/O Delivery
-    * System (...)
+    * Primitives (...)
+    * Global (...)
+    * Implementation (...)
+    * System Testing (...)
+    * Day-to-Day Production (...)
+    * Periodic Maintenance (...)
+    * Development Changes (...)
 
-* System
-    * Projects
-    * Project class [???]
-    * Embed Class [???]
-    * Template Class [???]
-    * Dictionaries
-    * Language (...)
+* Primitives (3)
+  * ...
 
-* Language
+* Global (3)
+  * ...
+
+* Implementation (3)
+  * Projects
+  * Project class [???]
+  * Embed Class [???]
+  * Template Class [???]
+  * Dictionaries (...)
+  * Language (...)
+
+* Dictionaries (4)
+  * Primitives
+  * Global
+  * Pool
+  * ...
+
+* Language (4)
+  * Primitives
+  * Global
   * Libraries
-  * Application
+  * Application (5)
     * Embeds [???]
     * Templates [???]
-    * Dictionary
+    * Dictionaries
     * Application Components (...)
 
-* Application Components
+* Application Components (6)
   * Procedures
   * ...
       
