@@ -6,14 +6,19 @@ Welcome to the TheRatExposed wiki!
   * System
     * Architecture
     * Environment
-    * System
-      * Project
-        * Project class [???]
-        * Application
-          * Template class
-          * Embed class [???]
-          * Procedures
-          * Dictionary
-          * ...
+    * System (...)
+
+* System
+    * Project
+    * Project class [???]
+    * Embed Class [???]
+    * Template Class [???]
+    * Language
+      * Application
+        * Embeds [???]
+        * Templates [???]
+        * Procedures
+        * Dictionary
+        * ...
       
       
