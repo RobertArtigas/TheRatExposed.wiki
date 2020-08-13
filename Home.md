@@ -9,6 +9,7 @@ This is the theory. Theory does not always match reality.
     * I/O Delivery
     * Primitives (...)
     * Global (...)
+    * Fonts
     * Implementation (...)
     * System Testing (...)
     * Day-to-Day Production (...)
