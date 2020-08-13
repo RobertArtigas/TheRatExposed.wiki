@@ -13,12 +13,14 @@ Welcome to the TheRatExposed wiki!
     * Project class [???]
     * Embed Class [???]
     * Template Class [???]
-    * Language
-      * Application
-        * Embeds [???]
-        * Templates [???]
-        * Procedures
-        * Dictionary
-        * ...
+    * Language (...)
+
+* Language
+  * Application
+    * Embeds [???]
+    * Templates [???]
+    * Dictionary
+      * Procedures
+      * ...
       
       
