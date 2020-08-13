@@ -1,5 +1,3 @@
-Welcome to the TheRatExposed wiki!
-
 # TheRat structure
 
 This is the theory. Theory does not always match reality.
