@@ -33,12 +33,14 @@ This is the theory. Theory does not always match reality.
 * Dictionaries (4)
   * Primitives
   * Global
+  * Fonts
   * Pool
   * ...
 
 * Language (4)
   * Primitives
   * Global
+  * Fonts
   * Libraries
   * Application (5)
     * Embeds [???]
