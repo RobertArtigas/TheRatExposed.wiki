@@ -28,29 +28,50 @@ This is the theory. Theory does not always match reality.
   * Project class [???]
   * Embed Class [???]
   * Template Class [???]
-  * Dictionaries (...)
-  * Language (...)
+  * Dictionary Components (...)
+  * Application Components (...)
 
-* Dictionaries (4)
+* Dictionary Components (4)
+  * Dictionaries (...)
+  * Views (Across Dictionaries)
+  * Relations (Across Dictionaries)
+  * ...
+
+* Dictionaries (5)
   * Primitives
   * Global
   * Fonts
-  * Pool
+  * Pools
+  * Tables
+    * Records
+    * Groups
+    * Fields (...)
+  * Aliases
+  * Views (Across tables)
+  * Relations (Across tables)
+
+* Fields (6)
+  * Field Types
   * ...
 
-* Language (4)
+* Application Components (4)
+  * Language (...)
+  * Application (...)
+  * ...
+
+* Language (5)
   * Primitives
   * Global
   * Fonts
   * Libraries
-  * Application (5)
-    * Embeds [???]
-    * Templates [???]
-    * Dictionaries
-    * Application Components (...)
+  * ...
 
-* Application Components (6)
+* Application (5)
+  * Embeds [???]
+  * Templates [???]
+  * Dictionaries
   * Procedures
   * ...
+
       
       
