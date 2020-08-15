@@ -1,4 +1,4 @@
-# TheRat structure
+# Record structure
 
 This is the theory. Theory does not always match reality.
 
