@@ -1,4 +1,4 @@
 # TheRat Introduction
 
 
-[Go Home](Home)
+[Home](Home)
