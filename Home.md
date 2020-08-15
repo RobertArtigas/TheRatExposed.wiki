@@ -1,4 +1,4 @@
-# TheRat (The Repository Archive Tool)
+# TheRat (The Repository Archive Tool) Exposed
 
 * [Introduction](Introduction)
 * [TheRat Structure](TheRatStructure)
