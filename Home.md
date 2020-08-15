@@ -1,6 +1,8 @@
 # TheRat (The Repository Archive Tool) Exposed
 
 * [Introduction](Introduction)
-* [TheRat Structure](TheRatStructure)
+* [Record Structure](TheRatStructure)
 
-[Go Code](https://github.com/RobertArtigas/TheRatExposed)      
+[Code](https://github.com/RobertArtigas/TheRatExposed)
+[Main](https://github.com/RobertArtigas)
+     
