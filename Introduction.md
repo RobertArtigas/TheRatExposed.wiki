@@ -1,4 +1,4 @@
-# TheRat Introduction
+# Introduction
 
 
 [Home](Home)
