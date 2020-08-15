@@ -73,4 +73,4 @@ This is the theory. Theory does not always match reality.
   * Procedures
   * ...
 
- [Go Home](Home)
+ [Home](Home)
